@@ -8,15 +8,15 @@ Before diving into the aftercare, it’s helpful to understand what dental crown
 
 There are several types of dental crowns available, each with its unique features and price points:
 
-*** Porcelain Crowns:** These offer a natural look and are often used for front teeth. They blend well with surrounding teeth but may be less durable for heavy biting forces.
+* **Porcelain Crowns:** These offer a natural look and are often used for front teeth. They blend well with surrounding teeth but may be less durable for heavy biting forces.
 
-*** Metal Crowns:** Made from gold or other metal alloys, these are incredibly strong and ideal for molars that endure significant pressure. They are less noticeable but not aesthetically pleasing.
+* **Metal Crowns:** Made from gold or other metal alloys, these are incredibly strong and ideal for molars that endure significant pressure. They are less noticeable but not aesthetically pleasing.
 
 * **Porcelain-Fused-to-Metal (PFM) Crowns:** Combining strength and aesthetics, these crowns have a metal base with a porcelain exterior.
 
-*** Ceramic Crowns:** Entirely made of ceramic, these crowns provide excellent aesthetics and are metal-free, suitable for those with metal allergies.
+* **Ceramic Crowns:** Entirely made of ceramic, these crowns provide excellent aesthetics and are metal-free, suitable for those with metal allergies.
 
-*** Zirconia Crowns:** Known for their durability and natural look, zirconia crowns are becoming increasingly popular.
+* **Zirconia Crowns:** Known for their durability and natural look, zirconia crowns are becoming increasingly popular.
 
 When considering dental work, the tooth crown cost varies significantly depending on the material used, the dentist’s expertise, and your location. On average, the price in Australia can range from $1,000 to $2,500 per crown. Porcelain and ceramic crowns tend to be on the higher end, while metal crowns may be slightly less expensive.
 
@@ -50,11 +50,11 @@ Some patients experience mild sensitivity to hot or cold foods after getting a c
 
 ## Additional Tips for Crown Care
 
-*** Floss Carefully:** When flossing around your crowned tooth, slide the floss out gently rather than pulling it straight up to avoid dislodging the crown.
+* **Floss Carefully:** When flossing around your crowned tooth, slide the floss out gently rather than pulling it straight up to avoid dislodging the crown.
 
-*** Watch for Signs of Problems:** If you notice pain, swelling, or a loose crown, make an appointment with your dentist promptly. Early intervention can prevent further complications.
+* **Watch for Signs of Problems:** If you notice pain, swelling, or a loose crown, make an appointment with your dentist promptly. Early intervention can prevent further complications.
 
-*** Avoid Staining Foods and Drinks:** Although crowns resist staining better than natural teeth, excessive consumption of coffee, tea, or red wine may affect the appearance of porcelain crowns over time.
+* **Avoid Staining Foods and Drinks:** Although crowns resist staining better than natural teeth, excessive consumption of coffee, tea, or red wine may affect the appearance of porcelain crowns over time.
 
 ## Summary
 
