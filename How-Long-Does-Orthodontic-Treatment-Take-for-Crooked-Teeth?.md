@@ -62,7 +62,7 @@ This is one reason why an individual assessment is more useful than comparing yo
 
 ## Can Preventive Dentistry Help Avoid Future Problems?
 
-Preventive dentistry focuses on maintaining healthy teeth and gums and identifying potential problems before they become more serious. While it cannot prevent every case of crooked teeth, maintaining good oral health can support a smoother orthodontic journey.
+[Preventive dentistry](https://yourhealthysmile.com.au/preventive-dentistry/) focuses on maintaining healthy teeth and gums and identifying potential problems before they become more serious. While it cannot prevent every case of crooked teeth, maintaining good oral health can support a smoother orthodontic journey.
 
 Regular dental visits can help identify issues such as tooth decay, gum problems or abnormal tooth development early. Keeping your teeth and gums healthy during orthodontic treatment is particularly important because appliances can create additional areas where plaque may accumulate.
 
@@ -94,7 +94,9 @@ So, how long does orthodontic treatment take for crooked teeth? For many people,
 **Your Healthy Smile Dentists**
 
 154 Bennett Rd,
+
 St Clair, NSW 2759, Australia
+
 +61296706991
 
 ![orthodontic near me](https://i.postimg.cc/qB2kYs4L/yhs-gmb-ss.png)
